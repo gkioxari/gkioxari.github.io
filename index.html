@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <style>
         :root {
-            --accent-1: #80c4b7;
+            --accent-1: #1f6fb2;
             --accent-2: #eec95c;
             --accent-3: #e3856b;
             --accent-4: #c78fd8;
@@ -92,7 +92,7 @@
             border-radius: 999px;
             font-size: 1.15rem;
             color: var(--accent-1);
-            background: rgba(128, 196, 183, 0.12);
+            background: rgba(31, 111, 178, 0.12);
             transition: color 0.2s, background 0.2s, transform 0.2s;
         }
 
@@ -221,8 +221,8 @@
         }
 
         .tag-2d {
-            background: rgba(128, 196, 183, 0.2);
-            color: #1a5c50;
+            background: rgba(31, 111, 178, 0.18);
+            color: #0f3f6b;
         }
 
         .tag-3d {
@@ -243,6 +243,11 @@
         .tag-world {
             background: rgba(94, 135, 64, 0.2);
             color: #246508;
+        }
+
+        .tag-robots {
+            background: rgba(96, 110, 130, 0.2);
+            color: #333f50;
         }
 
         .tag-best {
@@ -543,26 +548,26 @@
 
     <!-- Research Topics -->
     <section class="research">
-        <h2>Self-Improving Machine Perception</h2>
+        <h2>Perceiving the State of the Physical World</h2>
         <p align=justify>
-            My group builds visual systems that interpret the world from images, and continually get better at
-            doing so. This requires re-thinking optimization, training data and tasks.
+            Machines that act in the physical world need a measurable estimate of the world's state. My group
+            builds systems that perceive this state from images: what is there, where it is in metric 3D,
+            what it is for, and how it evolves over time. We then close the loop between perceiving the world and
+            acting in it.
         </p><br>
         <ul style="list-style: none; padding-left: 0;">
-            <li style="margin-bottom: 12px;">&#10148; We develop visual perception models that unlock new
-                capabilities
-                across both <span class="tag tag-2d">2D perception</span> and <span class="tag tag-3d">3D
-                    perception</span>:
-                from understanding images and reconstructing 3D structure to grounding and reasoning
-                about semantic concepts.</li>
-            <li style="margin-bottom: 12px;">&#10148; We develop algorithms that continually improve <span
-                    class="tag tag-spatial">spatial reasoning</span>
-                by closing the loop
-                between models and data, allowing systems to critique, augment, and re-curate their own training
-                experience so they can acquire stronger and more general visual understanding over time.
-                We believe this is the path toward state-persistent <span class="tag tag-world">world
-                    models</span>.
-            </li>
+            <li style="margin-bottom: 12px;">&#10148; We develop perception models across <span class="tag tag-2d">2D
+                    perception</span> and <span class="tag tag-3d">3D perception</span>
+                that lift image observations to a full estimate of the state: from recognizing objects and telling
+                instances apart, to reconstructing metric 3D structure, to grounding concepts of function,
+                affordance and safety.</li>
+            <li style="margin-bottom: 12px;">&#10148; We develop <span class="tag tag-spatial">embodied
+                    reasoning</span> over these states, composing them to answer spatial queries and plan actions,
+                and <span class="tag tag-world">world models</span> that evolve the state of the world over time
+                under the right dynamics and physical laws, even when it is not observed.</li>
+            <li style="margin-bottom: 12px;">&#10148; We bring perception to action in <span
+                    class="tag tag-robots">robots</span>, with perception acting as a verifier so that systems can react
+                and recover when the world departs from the plan.</li>
         </ul>
 
         <div class="topics">
@@ -594,12 +599,12 @@
             <div class="card">
                 <div class="tags">
                     <span class="tag tag-spatial">
-                        <h3>spatial reasoning</h3>
+                        <h3>embodied reasoning</h3>
                     </span>
                 </div>
                 <br>
-                <img src="teasers/papers/vadar_ex.gif" alt="Spatial reasoning teaser" />
-                <p>Agents that reason in space and time.</p>
+                <img src="teasers/papers/vadar_ex.gif" alt="Embodied reasoning teaser" />
+                <p>Agents that reason and plan over the state of the world.</p>
             </div>
 
             <!-- World Models -->
@@ -615,18 +620,16 @@
                 <p>State-persistent models of a world that evolves in time.</p>
             </div>
 
-            <!-- Tools -->
+            <!-- Robots -->
             <div class="card">
                 <div class="tags">
-                    <span class="tag tag-tools">
-                        <h3>tools</h3>
+                    <span class="tag tag-robots">
+                        <h3>robots</h3>
                     </span>
                 </div>
                 <br>
-                <img src="teasers/papers/pytorch3dlogo.png" alt="Tools teaser" />
-                <p>Tools for 3D,
-                    <a href="https://pytorch3d.org/" target="_blank">PyTorch3D</a>.
-                </p>
+                <video src="teasers/papers/pix2policy.mov" muted autoplay loop playsinline></video>
+                <p>Closed-loop perception, action, and verification.</p>
             </div>
 
         </div>
